@@ -1,4 +1,4 @@
-# Métodos numéricos en Java
+<p align="center"><img src="assets/portada.svg" width="100%" alt="Métodos numéricos en Java: raíces, polinomios e interpolación con interfaz gráfica. Java, Swing, NetBeans, Newton-Raphson y 5 métodos."></p>
 
 Colección de métodos numéricos con interfaz gráfica (Java Swing, proyectos de NetBeans), hechos durante el curso de Métodos Numéricos (2023).
 
